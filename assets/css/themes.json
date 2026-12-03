@@ -1,0 +1,14 @@
+{
+  "themes": [
+    {
+      "id": "arctic",
+      "name": "Arctic",
+      "file": "assets/css/themes/arctic.css"
+    },
+    {
+      "id": "glass",
+      "name": "Glass",
+      "file": "assets/css/themes/glass.css"
+    }
+  ]
+}

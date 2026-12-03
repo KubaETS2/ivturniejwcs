@@ -11,13 +11,11 @@
 <div class="hidden" id="adminApp">
 <div class="topline"><p class="note">Zalogowano jako <strong id="adminEmail"></strong> · 2FA aktywne</p><span class="tag">ADMIN</span></div><section aria-label="Ustawienia wyglądu strony" class="panel theme-picker-panel">
 <div><div class="eyebrow">USTAWIENIA TESTOWE</div><h3>WYGLĄD STRONY</h3>
-<p class="note">Wybierz motyw strony. Ustawienie zapisuje się w tej przeglądarce.</p></div>
+<p class="note">Wybierz motyw strony. Ustawienie zapisuje się w tej przeglądarce. Nowe motywy dodawaj jako pliki CSS do folderu <code>assets/css/themes/</code> — lista odświeży się automatycznie po zakończeniu GitHub Actions.</p></div>
 <div class="theme-picker-controls">
 <label for="siteThemeSelect">AKTYWNY MOTYW</label>
 <select id="siteThemeSelect">
 <option value="original">Oryginalny — obecny wygląd</option>
-<option value="glass">Modern Glass — ciemny, przezroczysty</option>
-<option value="arctic">Arctic Arena — jasny, niebieski</option>
 </select>
 <span aria-live="polite" class="note" id="siteThemeStatus">Zmiana obejmuje wszystkie podstrony w tej przeglądarce.</span>
 </div>
@@ -37,10 +35,27 @@ Zawodnik 5" required="" rows="5"></textarea></div><div class="grid2"><div class=
  var select=document.getElementById('siteThemeSelect');
  var status=document.getElementById('siteThemeStatus');
  if(!select || !window.IVCSTheme) return;
- select.value=window.IVCSTheme.get();
+ function refreshThemes(){
+   var current=window.IVCSTheme.get();
+   var list=window.IVCSTheme.list();
+   select.innerHTML='';
+   var original=document.createElement('option');
+   original.value='original'; original.textContent='Oryginalny — obecny wygląd';
+   select.appendChild(original);
+   list.forEach(function(theme){
+     var option=document.createElement('option');
+     option.value=theme.id; option.textContent=theme.name;
+     select.appendChild(option);
+   });
+   select.value=current;
+   if(status) status.textContent='Dostępne motywy: '+list.length+'. Nowy plik CSS dodany do assets/css/themes/ pojawi się tutaj po aktualizacji listy przez GitHub Actions.';
+ }
  select.addEventListener('change',function(){
    window.IVCSTheme.apply(select.value);
    if(status) status.textContent='Aktywny motyw: '+select.options[select.selectedIndex].text;
  });
+ document.addEventListener('ivcs-themes-loaded',refreshThemes);
  document.addEventListener('ivcs-theme-change',function(e){select.value=e.detail.theme;});
+ if(window.IVCSTheme.ready && typeof window.IVCSTheme.ready.then==='function') window.IVCSTheme.ready.then(refreshThemes);
+ else refreshThemes();
 })();</script></body></html>

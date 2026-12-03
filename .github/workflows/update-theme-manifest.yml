@@ -1,0 +1,33 @@
+name: Update CSS theme list
+
+on:
+  push:
+    paths:
+      - 'assets/css/themes/*.css'
+      - 'scripts/generate-theme-manifest.py'
+      - '.github/workflows/update-theme-manifest.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    if: github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Generate theme manifest
+        run: python3 scripts/generate-theme-manifest.py
+      - name: Commit manifest when changed
+        run: |
+          if git diff --quiet -- assets/css/themes.json; then
+            echo 'Manifest is already up to date.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/css/themes.json
+          git commit -m 'chore: update CSS theme manifest'
+          git push
