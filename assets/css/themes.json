@@ -6,6 +6,11 @@
       "file": "assets/css/themes/arctic.css"
     },
     {
+      "id": "crimson-ops",
+      "name": "Crimson Ops",
+      "file": "assets/css/themes/crimson-ops.css"
+    },
+    {
       "id": "glass",
       "name": "Glass",
       "file": "assets/css/themes/glass.css"
