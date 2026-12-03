@@ -1005,8 +1005,9 @@ dialog::backdrop{background:rgba(0,0,0,.72)}dialog[open]{display:block}#accountM
 /* Embedded style block 1 from index.html */
 
     body.page-index * { box-sizing: border-box; }
-    body.page-index { width: 100%; height: 100%; margin: 0; overflow: hidden; background: #080d18; }
-    body.page-index #site-frame { display: block; width: 100%; height: 100%; border: 0; background: #080d18; }
+    html:has(body.page-index) { min-height: 100%; height: auto; overflow-y: auto; }
+    body.page-index { width: 100%; min-height: 100vh; height: auto; margin: 0; overflow-x: hidden; overflow-y: auto; background: #080d18; }
+    body.page-index #site-frame { display: block; width: 100%; height: 100vh; min-height: 100vh; border: 0; background: #080d18; overflow: auto; }
 
 /* ==================== PAGE: INFO (scoped) ==================== */
 @scope (body.page-info) {
