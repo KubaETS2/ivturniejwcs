@@ -1,6 +1,26 @@
 {
   "themes": [
     {
+      "id": "01_neo-white",
+      "name": "01 Neo White",
+      "file": "assets/css/themes/01_neo-white.css"
+    },
+    {
+      "id": "02_terminal_grid",
+      "name": "02 Terminal Grid",
+      "file": "assets/css/themes/02_TERMINAL_GRID.css"
+    },
+    {
+      "id": "03_arena_broadcast",
+      "name": "03 Arena Broadcast",
+      "file": "assets/css/themes/03_ARENA_BROADCAST.css"
+    },
+    {
+      "id": "04_retro_magazine",
+      "name": "04 Retro Magazine",
+      "file": "assets/css/themes/04_RETRO_MAGAZINE.css"
+    },
+    {
       "id": "arctic",
       "name": "Arctic",
       "file": "assets/css/themes/arctic.css"
