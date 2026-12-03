@@ -1,6 +1,5 @@
+/* Embedded style block 1 from faceit.html */
 
-
-/* Extracted from faceit.html */
 .faceit-page{max-width:980px;margin:0 auto;padding:34px 18px 56px}
 .faceit-hero{text-align:center;padding:30px 22px;margin-bottom:22px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(145deg,#17131a,#101015)}
 .faceit-hero h1{margin:0 0 10px;font-size:clamp(34px,6vw,58px);font-weight:900;letter-spacing:.02em}
@@ -13,8 +12,9 @@
 .faceit-video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 .faceit-back{display:inline-block;margin-top:20px;color:var(--muted);text-decoration:none}
 .faceit-back:hover{color:#ffad24}
- */
 
+
+/* Embedded style block 2 from faceit.html */
 
     .faceit-video-placeholder{background:#050505}
     .faceit-video-play{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:#050505;cursor:pointer}

@@ -1,6 +1,5 @@
+/* Embedded style block 1 from info.html */
 
-
-/* Extracted from info.html */
 .info-page{padding-bottom:20px}
 .info-hero{padding:28px;margin-top:12px;border-color:#8a4b16;background:linear-gradient(125deg,#2b1a0d,#17171d 68%)}
 .info-hero h3{font-size:clamp(34px,5vw,54px);margin:13px 0;color:#ffad24}
@@ -21,3 +20,10 @@
 .info-prizes strong{color:#ffad24;text-align:right}
 @media(max-width:850px){.info-date-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.info-date-grid{grid-template-columns:1fr}.info-hero{padding:18px}.info-prizes div{align-items:flex-start;flex-direction:column;gap:5px}.info-prizes strong{text-align:left}}
+
+
+.moved-style-151{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;width:100%} /* extracted from info.html */
+
+.moved-style-152{flex:1;min-width:220px} /* extracted from info.html */
+
+.moved-style-153{white-space:nowrap;flex-shrink:0} /* extracted from info.html */

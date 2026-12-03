@@ -1,30 +1,26 @@
-<!doctype html>
-<html lang="pl"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BlazePL007 — Turniej CS2</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<link rel="stylesheet" href="assets/css/style.css?v=theme1">
+<!DOCTYPE html>
 
-<link rel="stylesheet" href="assets/css/pages/home.css?v=1">
-<link rel="stylesheet" href="assets/css/theme-loader.css?v=1">
-<link rel="stylesheet" href="assets/css/html-extracted.css?v=1">
-<script src="assets/js/theme-loader.js?v=1"></script>
-</head><body>
+<html lang="pl"><head>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/>
+<title>BlazePL007 — Turniej CS2</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&amp;family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<link href="assets/css/style.css?v=8" rel="stylesheet"/>
+
+<link href="assets/css/pages/home.css" rel="stylesheet"/><script src="assets/js/theme-loader.js"></script></head><body>
 <div id="site-navbar"></div><script src="assets/js/navbar.js?v=10"></script>
 <main class="wrap">
-<div class="hero"><div><div class="eyebrow"><i class="dot"></i> TURNIEJ SPOŁECZNOŚCI · COUNTER-STRIKE 2</div><h1>WALCZ O <span>ZWYCIĘSTWO.</span></h1><p class="lead">Turniej CS2 społeczności BlazePL007. Załóż konto, stwórz drużynę i śledź rywalizację. Drabinka, wyniki i lista drużyn są dostępne na osobnych podstronach.</p><div class="actions"><a class="btn" id="registrationCtaTop" href="team-register.html">ZAPISZ DRUŻYNĘ →</a><a class="btn ghost" id="phaseCta" href="results.html">ZOBACZ WYNIKI</a><a class="btn ghost" href="info.html">INFORMACJE I REGULAMIN</a></div></div><div class="hero-art"><img class="hero-banner-img" src="assets/turniej-banner.png" alt="Baner turnieju CS2 BlazePL007"></div></div>
+<div class="hero"><div><div class="eyebrow"><i class="dot"></i> TURNIEJ SPOŁECZNOŚCI · COUNTER-STRIKE 2</div><h1>WALCZ O <span>ZWYCIĘSTWO.</span></h1><p class="lead">Turniej CS2 społeczności BlazePL007. Załóż konto, stwórz drużynę i śledź rywalizację. Drabinka, wyniki i lista drużyn są dostępne na osobnych podstronach.</p><div class="actions"><a class="btn" href="team-register.html" id="registrationCtaTop">ZAPISZ DRUŻYNĘ →</a><a class="btn ghost" href="results.html" id="phaseCta">ZOBACZ WYNIKI</a><a class="btn ghost" href="info.html">INFORMACJE I REGULAMIN</a></div></div><div class="hero-art"><img alt="Baner turnieju CS2 BlazePL007" class="hero-banner-img" src="assets/turniej-banner.png"/></div></div>
 <section id="twitch-live">
- <div class="head"><div><div class="eyebrow"><i class="dot"></i> TRANSMISJA NA ŻYWO</div><h2>BLAZEPL007 LIVE</h2><p>Oglądaj transmisję i rozmawiaj z czatem bezpośrednio na stronie.</p></div><a class="btn ghost" href="https://www.twitch.tv/blazepl007" target="_blank" rel="noopener">OTWÓRZ TWITCH ↗</a></div>
- <div class="twitch-embed">
-  <div class="twitch-player"><iframe src="https://player.twitch.tv/?channel=blazepl007&parent=blazepl007.github.io&muted=true" allowfullscreen="true" scrolling="no" title="Transmisja BlazePL007"></iframe></div>
-  <div class="twitch-chat"><iframe src="https://www.twitch.tv/embed/blazepl007/chat?parent=blazepl007.github.io&darkpopout" scrolling="no" title="Czat Twitch BlazePL007"></iframe></div>
- </div>
+<div class="head"><div><div class="eyebrow"><i class="dot"></i> TRANSMISJA NA ŻYWO</div><h2>BLAZEPL007 LIVE</h2><p>Oglądaj transmisję i rozmawiaj z czatem bezpośrednio na stronie.</p></div><a class="btn ghost" href="https://www.twitch.tv/blazepl007" rel="noopener" target="_blank">OTWÓRZ TWITCH ↗</a></div>
+<div class="twitch-embed">
+<div class="twitch-player"><iframe allowfullscreen="true" scrolling="no" src="https://player.twitch.tv/?channel=blazepl007&amp;parent=blazepl007.github.io&amp;muted=true" title="Transmisja BlazePL007"></iframe></div>
+<div class="twitch-chat"><iframe scrolling="no" src="https://www.twitch.tv/embed/blazepl007/chat?parent=blazepl007.github.io&amp;darkpopout" title="Czat Twitch BlazePL007"></iframe></div>
+</div>
 </section>
 <div class="stats"><div class="stat"><strong id="statTeams">—</strong><span>ZATWIERDZONE DRUŻYNY</span></div><div class="stat"><strong>5 VS 5</strong><span>FORMAT MECZÓW</span></div><div class="stat"><strong id="statMatches">—</strong><span>ROZEGRANE MECZE</span></div></div>
-<section id="zapisy"><div class="twitch"><div><div class="eyebrow"><i class="dot"></i> ZAPISY DO TURNIEJU</div><h3>STWÓRZ KONTO I ZGŁOŚ DRUŻYNĘ</h3><p>Rejestracja, logowanie i formularz zgłoszeniowy znajdują się na osobnej stronie.</p></div><a class="btn" id="registrationCtaBottom" href="team-register.html">ZAPISZ DRUŻYNĘ →</a></div></section>
-
+<section id="zapisy"><div class="twitch"><div><div class="eyebrow"><i class="dot"></i> ZAPISY DO TURNIEJU</div><h3>STWÓRZ KONTO I ZGŁOŚ DRUŻYNĘ</h3><p>Rejestracja, logowanie i formularz zgłoszeniowy znajdują się na osobnej stronie.</p></div><a class="btn" href="team-register.html" id="registrationCtaBottom">ZAPISZ DRUŻYNĘ →</a></div></section>
 </main><footer><div class="wrap foot"><span>© 2026 BLAZEPL007 · TURNIEJ CS2</span><span>Community tournament · Counter-Strike 2</span></div></footer>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="supabase-config.js"></script>
 <script>

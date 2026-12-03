@@ -1,4 +1,43 @@
-
-
-/* Extracted from account.html@media(max-width:850px){#accountMain .grid2{grid-template-columns:1fr!important}} */
+/* Embedded style block 1 from account.html */
+@media(max-width:850px){#accountMain .grid2{grid-template-columns:1fr!important}}
 dialog::backdrop{background:rgba(0,0,0,.72)}dialog[open]{display:block}#accountMain .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}#accountMain .grid2>.panel{min-width:0}@media(max-width:850px){#accountMain .grid2{grid-template-columns:1fr!important}}
+
+.moved-style-021{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start} /* extracted from account.html */
+
+.moved-style-024{font-size:25px;margin:12px 0} /* extracted from account.html */
+
+.moved-style-025{margin-top:18px;background:#111116} /* extracted from account.html */
+
+.moved-style-027{font-size:22px;margin:10px 0} /* extracted from account.html */
+
+.moved-style-031{background:#fff;padding:12px;display:inline-block;margin:12px 0} /* extracted from account.html */
+
+.moved-style-032{width:190px;height:190px;display:block} /* extracted from account.html */
+
+.moved-style-037{max-width:240px} /* extracted from account.html */
+
+.moved-style-039{margin-top:10px} /* extracted from account.html */
+
+.moved-style-041{margin-top:18px;background:#111116} /* extracted from account.html */
+
+.moved-style-043{font-size:22px;margin:10px 0} /* extracted from account.html */
+
+.moved-style-047{border-top:1px solid var(--line);margin-top:18px;padding-top:16px} /* extracted from account.html */
+
+.moved-style-048{font-size:22px;margin:10px 0;color:#ff806e} /* extracted from account.html */
+
+.moved-style-052{background:#a83232;margin-top:10px;margin-left:10px} /* extracted from account.html */
+
+.moved-style-054{margin-top:16px} /* extracted from account.html */
+
+.moved-style-055{display:block;margin-top:10px} /* extracted from account.html */
+
+.moved-style-058{font-size:27px;margin:12px 0} /* extracted from account.html */
+
+.moved-style-060{margin-top:16px;display:inline-block} /* extracted from account.html */
+
+.moved-style-061{max-width:520px;width:calc(100% - 32px);background:#17171d;color:#fff;border:1px solid var(--line);border-radius:8px;padding:24px} /* extracted from account.html */
+
+.moved-style-063{margin-top:0} /* extracted from account.html */
+
+.moved-style-078{display:flex;gap:10px;flex-wrap:wrap} /* extracted from account.html */
