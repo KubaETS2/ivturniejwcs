@@ -9,11 +9,6 @@
       "id": "glass",
       "name": "Glass",
       "file": "assets/css/themes/glass.css"
-    },
-    {
-      "id": "glass2",
-      "name": "Glass2",
-      "file": "assets/css/themes/glass2.css"
     }
   ]
 }

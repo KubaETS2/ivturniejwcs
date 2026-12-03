@@ -1,6 +1,0 @@
-
-.theme-picker-panel{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:18px 0;padding:20px!important}
-.theme-picker-controls{display:grid;gap:8px;min-width:min(100%,340px)}
-.theme-picker-controls label{font-size:11px;font-weight:800;letter-spacing:1px;color:var(--pale)}
-.theme-picker-controls select{width:100%;padding:12px;border-radius:9px;background:#101018;color:#fff;border:1px solid var(--line)}
-@media(max-width:700px){.theme-picker-panel{display:grid}.theme-picker-controls{min-width:0}}
