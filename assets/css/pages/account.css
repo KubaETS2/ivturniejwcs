@@ -1,4 +1,4 @@
 
 
-/* Extracted from account.html@media(max-width:850px){#accountMain .grid2{grid-template-columns:1fr!important}}
+/* Extracted from account.html@media(max-width:850px){#accountMain .grid2{grid-template-columns:1fr!important}} */
 dialog::backdrop{background:rgba(0,0,0,.72)}dialog[open]{display:block}#accountMain .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}#accountMain .grid2>.panel{min-width:0}@media(max-width:850px){#accountMain .grid2{grid-template-columns:1fr!important}}
