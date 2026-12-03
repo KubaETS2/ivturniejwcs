@@ -1,0 +1,31 @@
+/* NEO WHITE — jasny, nowoczesny portal esportowy */
+:root{--bg:#edf1f6;--panel:#fff;--line:#d7deea;--purple:#2459d6;--pale:#173d9c;--white:#111827;--muted:#667085;--green:#16834a;--red:#d92d20}
+html{color-scheme:light;scroll-behavior:smooth}
+body{margin:0;background:#edf1f6;color:#111827;font-family:Inter,Arial,sans-serif;background-image:linear-gradient(135deg,#e9eff8 0%,#f8fafc 55%,#e5ebf5 100%)}
+a{color:#2459d6}
+nav{height:82px;background:rgba(255,255,255,.94);border-bottom:1px solid #dce3ed;box-shadow:0 5px 22px #1d35570d;backdrop-filter:blur(16px)}
+.brand{color:#101828}.brand small{color:#667085}.logo{border-radius:13px;background:linear-gradient(145deg,#3478f6,#153c9b);box-shadow:0 6px 16px #2459d633}
+.navlinks{color:#475467}.navlinks a:hover{color:#2459d6}
+.btn{background:#2459d6;color:#fff;border-radius:8px;box-shadow:0 5px 12px #2459d622}.btn:hover{background:#1746b5}.btn.ghost{background:#fff;color:#344054;border:1px solid #cbd5e1}
+.hero{padding:58px 0 34px;grid-template-columns:1.05fr .95fr;gap:28px}
+.eyebrow{color:#2459d6;letter-spacing:2px}.dot{background:#2459d6}
+h1,h2,h3{font-family:Inter,Arial,sans-serif;text-transform:none;letter-spacing:-.045em;line-height:1.02}
+h1{font-size:clamp(44px,6vw,76px);font-weight:900}h1 span{color:#2459d6}
+.lead{color:#475467;font-size:15px}
+.hero-art{background:linear-gradient(145deg,#dce8ff,#f8fbff);border:1px solid #c8d8f4;border-radius:22px;box-shadow:0 18px 45px #1d355714}
+.emblem{color:#173d9c;text-shadow:none}.emblem small{color:#2459d6}
+.stats{gap:14px}.stat,.panel{background:#fff;border:1px solid #dce3ed;border-radius:14px;box-shadow:0 8px 24px #1d35570b}
+.stat strong{color:#101828}.stat span,.tag{color:#667085}
+section{padding:28px 0 48px}.head h2{font-size:34px}.head p{color:#667085}
+.round{background:#fff;border:1px solid #dce3ed;border-radius:14px;padding:17px;box-shadow:0 8px 24px #1d35570b}
+.round h3,.scorebig{color:#2459d6}.match,.result,.teamcard{background:#f8fafc;border:1px solid #e1e7ef;border-radius:10px;color:#1d2939}
+.teamline{color:#344054}.teamline+.teamline{border-top:1px solid #e5eaf1}.winner{color:#16834a}
+.field input,.field textarea,input,select,textarea{background:#fff!important;color:#101828!important;border:1px solid #cbd5e1!important;border-radius:8px!important}
+.field label,label{color:#344054}.field input:focus,.field textarea:focus,input:focus,select:focus,textarea:focus{border-color:#2459d6!important;box-shadow:0 0 0 3px #2459d61a!important}
+.notice{background:#eff6ff;border:1px solid #bfdbfe;color:#1e40af}
+.twitch{background:linear-gradient(110deg,#e3edff,#fff);border:1px solid #bfd2f4;border-radius:16px}
+.twitch p{color:#475467}footer{background:#fff;border-top:1px solid #dce3ed;color:#667085}
+.tabs button{background:#fff;color:#344054;border:1px solid #cbd5e1}.tabs button.active{background:#2459d6;color:#fff;border-color:#2459d6}
+#twitch-live .twitch-player,#twitch-live .twitch-chat{border:1px solid #cbd5e1;border-radius:12px}
+html,body{min-height:100%;height:auto;overflow-x:hidden;overflow-y:auto}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:38px}.head h2{font-size:30px}}

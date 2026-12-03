@@ -1,0 +1,33 @@
+/* TERMINAL GRID — industrialny interfejs / zielony terminal */
+:root{--bg:#080d0b;--panel:#0d1712;--line:#244331;--purple:#63e69a;--pale:#a4ffc5;--white:#e3f5e9;--muted:#7f9b89;--green:#63e69a;--red:#ff6677}
+html{color-scheme:dark;scroll-behavior:smooth}
+body{margin:0;background:#080d0b;color:#e3f5e9;font-family:"IBM Plex Mono","Cascadia Code",Consolas,monospace;background-image:linear-gradient(rgba(99,230,154,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(99,230,154,.035) 1px,transparent 1px);background-size:28px 28px}
+a{color:#a4ffc5}
+nav{height:66px;background:#080d0bf2;border-bottom:1px solid #315b40;box-shadow:0 8px 24px #0008}
+.brand{letter-spacing:.08em}.brand small{color:#7f9b89;letter-spacing:2px}.logo{border-radius:2px;background:#63e69a;color:#061009;box-shadow:0 0 20px #63e69a55}
+.navlinks{color:#a6c4b1;font-family:inherit;font-size:11px;letter-spacing:.04em}
+.btn{border-radius:2px;background:#63e69a;color:#061009;font-family:inherit;text-transform:uppercase;letter-spacing:.06em;box-shadow:none}.btn:hover{background:#a4ffc5}.btn.ghost{background:transparent;border:1px solid #4d8c62;color:#a4ffc5}
+.hero{padding:48px 0 30px;grid-template-columns:1fr;gap:20px}
+.hero-art{min-height:150px;border-radius:2px;border:1px solid #315b40;background:repeating-linear-gradient(135deg,#0d1712 0 12px,#101e16 12px 24px);justify-content:flex-start;padding:28px}
+.emblem{text-align:left;text-shadow:0 0 22px #63e69a55}.emblem b{font-size:76px}.emblem small{color:#63e69a;letter-spacing:4px}
+h1,h2,h3{font-family:inherit;text-transform:uppercase;letter-spacing:-.04em;line-height:1.05}
+h1{font-size:clamp(38px,6vw,70px)}h1 span{color:#63e69a;display:inline}
+.eyebrow{color:#63e69a;letter-spacing:.15em}.dot{background:#63e69a;box-shadow:0 0 12px #63e69a}
+.lead{color:#a6c4b1;max-width:760px}
+.stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border:1px solid #315b40}
+.stat,.panel{background:#0d1712;border:0;border-right:1px solid #244331;border-radius:0;box-shadow:none}
+.stat strong{color:#a4ffc5;font-family:inherit}.stat span,.tag{color:#7f9b89}
+section{padding:24px 0 38px}.head{border-bottom:1px dashed #315b40;padding-bottom:12px}.head h2{font-size:28px}.head p{color:#7f9b89}
+.rounds{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.round{padding:14px;background:#0d1712;border:1px solid #244331}
+.round h3,.scorebig{color:#63e69a}.match,.result,.teamcard{background:#080d0b;border:1px solid #244331;border-radius:2px;color:#d5eadc}
+.teamline{color:#c5ddce}.teamline+.teamline{border-top:1px dashed #244331}.winner{color:#63e69a}
+.btn,.tabs button{border-radius:2px}
+.field input,.field textarea,input,select,textarea{background:#050907!important;color:#dff7e7!important;border:1px solid #315b40!important;border-radius:2px!important;font-family:inherit!important}
+.field label,label{color:#a4ffc5}.field input:focus,.field textarea:focus,input:focus,select:focus,textarea:focus{border-color:#63e69a!important;box-shadow:0 0 0 2px #63e69a22!important}
+.notice{background:#102319;border:1px solid #315b40;color:#a4ffc5;border-radius:2px}
+.twitch{background:#0d1712;border:1px solid #315b40;border-radius:2px}.twitch p{color:#a6c4b1}
+footer{border-top:1px solid #315b40;color:#7f9b89}
+.tabs button{background:#0d1712;border:1px solid #315b40;color:#a6c4b1;border-radius:2px}.tabs button.active{background:#63e69a;color:#061009;border-color:#63e69a}
+#twitch-live .twitch-player,#twitch-live .twitch-chat{border:1px solid #315b40;border-radius:2px}
+html,body{min-height:100%;height:auto;overflow-x:hidden;overflow-y:auto}
+@media(max-width:760px){.hero{padding-top:32px}.stats{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid #244331}.rounds{grid-template-columns:1fr}.head h2{font-size:24px}}

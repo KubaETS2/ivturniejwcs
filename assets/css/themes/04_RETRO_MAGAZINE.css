@@ -1,0 +1,33 @@
+/* RETRO MAGAZINE — jasny editorial / sportowa gazeta */
+:root{--bg:#f1eadb;--panel:#fffaf0;--line:#d5c8ae;--purple:#a33b2d;--pale:#7b241d;--white:#211d18;--muted:#756b5e;--green:#32734d;--red:#b52f2a}
+html{color-scheme:light;scroll-behavior:smooth}
+body{margin:0;background:#f1eadb;color:#211d18;font-family:Georgia,"Times New Roman",serif;background-image:repeating-linear-gradient(0deg,#6e4b2310 0 1px,transparent 1px 5px)}
+a{color:#a33b2d}
+nav{height:70px;background:#f8f2e7;border-bottom:3px double #a33b2d;box-shadow:none}
+.brand{font-family:Georgia,serif;text-transform:uppercase;letter-spacing:.06em}.brand small{color:#756b5e}
+.logo{border-radius:0;background:#a33b2d;color:#fff;box-shadow:none}
+.navlinks{font-family:Arial,sans-serif;color:#51483d;font-size:11px;text-transform:uppercase;letter-spacing:.08em}
+.btn{background:#a33b2d;color:#fff;border-radius:0;font-family:Arial,sans-serif;text-transform:uppercase;letter-spacing:.08em;box-shadow:none}.btn:hover{background:#7b241d}.btn.ghost{background:transparent;color:#7b241d;border:1px solid #a33b2d}
+.hero{padding:48px 0 34px;grid-template-columns:1fr .85fr;gap:30px}
+.eyebrow{color:#a33b2d;font-family:Arial,sans-serif;letter-spacing:.18em}.dot{background:#a33b2d}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;text-transform:uppercase;letter-spacing:-.04em;line-height:.94}
+h1{font-size:clamp(50px,7vw,88px);font-weight:900}h1 span{color:#a33b2d}
+.lead{font-family:Arial,sans-serif;color:#51483d;line-height:1.8}
+.hero-art{min-height:280px;border:4px double #a33b2d;border-radius:0;background:#e4d8c3;box-shadow:8px 8px 0 #a33b2d20}
+.emblem{color:#7b241d;text-shadow:none}.emblem small{color:#a33b2d;font-family:Arial,sans-serif;letter-spacing:.25em}
+.stats{gap:0;border-top:1px solid #a99a80;border-bottom:1px solid #a99a80}
+.stat,.panel{background:#fffaf0;border:0;border-right:1px solid #d5c8ae;border-radius:0;box-shadow:none}
+.stat strong{font-family:Georgia,serif;font-size:34px;color:#a33b2d}.stat span,.tag{font-family:Arial,sans-serif;color:#756b5e}
+section{padding:28px 0 44px}.head{border-bottom:3px double #a33b2d;padding-bottom:12px}.head h2{font-size:36px}.head p{font-family:Arial,sans-serif;color:#756b5e}
+.rounds{gap:12px}.round{background:#fffaf0;border:1px solid #d5c8ae;border-radius:0;padding:16px}
+.round h3,.scorebig{color:#a33b2d}.match,.result,.teamcard{background:#f7f0e4;border:1px solid #d5c8ae;border-radius:0;color:#211d18}
+.teamline{color:#51483d}.teamline+.teamline{border-top:1px solid #d5c8ae}.winner{color:#32734d}
+.field input,.field textarea,input,select,textarea{background:#fffaf0!important;color:#211d18!important;border:1px solid #b9aa90!important;border-radius:0!important}
+.field label,label{color:#51483d}.field input:focus,.field textarea:focus,input:focus,select:focus,textarea:focus{border-color:#a33b2d!important;box-shadow:0 0 0 2px #a33b2d1c!important}
+.notice{background:#f4e4dc;border:1px solid #c58a7f;color:#7b241d;border-radius:0}
+.twitch{background:#e8ddca;border:1px solid #a33b2d;border-radius:0}.twitch p{color:#51483d}
+footer{background:#e6dccb;border-top:3px double #a33b2d;color:#756b5e}
+.tabs button{background:#fffaf0;border:1px solid #b9aa90;color:#51483d;border-radius:0}.tabs button.active{background:#a33b2d;color:#fff;border-color:#a33b2d}
+#twitch-live .twitch-player,#twitch-live .twitch-chat{border:1px solid #a99a80;border-radius:0}
+html,body{min-height:100%;height:auto;overflow-x:hidden;overflow-y:auto}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:34px}.head h2{font-size:30px}.stats{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid #d5c8ae}}
