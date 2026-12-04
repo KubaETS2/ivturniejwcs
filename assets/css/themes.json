@@ -1,19 +1,14 @@
 {
   "themes": [
     {
-      "id": "02_terminal_grid",
-      "name": "02 Terminal Grid",
-      "file": "assets/css/themes/02_TERMINAL_GRID.css"
+      "id": "archive_atlas",
+      "name": "Archive Atlas",
+      "file": "assets/css/themes/ARCHIVE_ATLAS.css"
     },
     {
-      "id": "03_arena_broadcast",
-      "name": "03 Arena Broadcast",
-      "file": "assets/css/themes/03_ARENA_BROADCAST.css"
-    },
-    {
-      "id": "04_retro_magazine",
-      "name": "04 Retro Magazine",
-      "file": "assets/css/themes/04_RETRO_MAGAZINE.css"
+      "id": "arena_broadcast",
+      "name": "Arena Broadcast",
+      "file": "assets/css/themes/ARENA_BROADCAST.css"
     },
     {
       "id": "command-center",
@@ -34,6 +29,26 @@
       "id": "glass2",
       "name": "Glass2",
       "file": "assets/css/themes/glass2.css"
+    },
+    {
+      "id": "neon_raceway",
+      "name": "Neon Raceway",
+      "file": "assets/css/themes/NEON_RACEWAY.css"
+    },
+    {
+      "id": "retro_magazine",
+      "name": "Retro Magazine",
+      "file": "assets/css/themes/RETRO_MAGAZINE.css"
+    },
+    {
+      "id": "swiss_editorial",
+      "name": "Swiss Editorial",
+      "file": "assets/css/themes/SWISS_EDITORIAL.css"
+    },
+    {
+      "id": "terminal_grid",
+      "name": "Terminal Grid",
+      "file": "assets/css/themes/TERMINAL_GRID.css"
     }
   ]
 }
