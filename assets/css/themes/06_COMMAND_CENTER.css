@@ -343,3 +343,31 @@ main{min-height:0}
   }
   .page-home footer{padding-left:20px!important}
 }
+
+
+
+/* NAV SPACING PATCH — wyśrodkowanie treści w obszarze obok lewego docka */
+@media(min-width:761px){
+  body:not(.page-index) main{
+    box-sizing:border-box!important;
+  }
+  body:not(.page-index) main > .wrap,
+  body:not(.page-index) main .wrap{
+    margin-left:auto!important;
+    margin-right:auto!important;
+  }
+}
+
+@media(min-width:761px){
+  .page-home main.wrap{
+    box-sizing:border-box!important;
+    width:calc(100% - var(--sidebar) - 64px)!important;
+    max-width:1420px!important;
+    margin-left:calc(var(--sidebar) + 32px)!important;
+    margin-right:32px!important;
+  }
+  body:not(.page-index) main{
+    padding-left:32px!important;
+    padding-right:32px!important;
+  }
+}

@@ -410,3 +410,34 @@ footer{background:#080a0c!important;border-top:1px solid rgba(255,145,35,.2)!imp
   outline:2px solid currentColor!important;
   outline-offset:3px!important;
 }
+
+
+
+/* NAVBAR PATCH — desktop bez zawijania menu do drugiego wiersza */
+@media(min-width:901px){
+  .site-nav .inner{
+    flex-wrap:nowrap!important;
+    gap:clamp(8px,1.25vw,18px)!important;
+  }
+  .site-nav .brand,
+  .site-nav .navlinks,
+  .site-nav .nav-actions{
+    flex-wrap:nowrap!important;
+    min-width:0!important;
+  }
+  .site-nav .brand{flex:0 0 auto!important}
+  .site-nav .navlinks{
+    display:flex!important;
+    flex:1 1 auto!important;
+    white-space:nowrap!important;
+    justify-content:center!important;
+    gap:clamp(3px,.55vw,9px)!important;
+  }
+  .site-nav .navlinks a{
+    white-space:nowrap!important;
+    padding-left:clamp(6px,.7vw,11px)!important;
+    padding-right:clamp(6px,.7vw,11px)!important;
+    font-size:clamp(10px,.82vw,13px)!important;
+  }
+  .site-nav .nav-actions{flex:0 0 auto!important;margin-left:auto!important}
+}
