@@ -99,6 +99,56 @@
       "id": "20_matrix_command",
       "name": "20 Matrix Command",
       "file": "assets/css/themes/20_MATRIX_COMMAND.css"
+    },
+    {
+      "id": "21_editorial_split",
+      "name": "21 Editorial Split",
+      "file": "assets/css/themes/21_EDITORIAL_SPLIT.css"
+    },
+    {
+      "id": "22_dashboard_tiles",
+      "name": "22 Dashboard Tiles",
+      "file": "assets/css/themes/22_DASHBOARD_TILES.css"
+    },
+    {
+      "id": "23_right_sidebar",
+      "name": "23 Right Sidebar",
+      "file": "assets/css/themes/23_RIGHT_SIDEBAR.css"
+    },
+    {
+      "id": "24_centered_stage",
+      "name": "24 Centered Stage",
+      "file": "assets/css/themes/24_CENTERED_STAGE.css"
+    },
+    {
+      "id": "25_scoreboard_wide",
+      "name": "25 Scoreboard Wide",
+      "file": "assets/css/themes/25_SCOREBOARD_WIDE.css"
+    },
+    {
+      "id": "26_magazine_masonry",
+      "name": "26 Magazine Masonry",
+      "file": "assets/css/themes/26_MAGAZINE_MASONRY.css"
+    },
+    {
+      "id": "27_bottom_info_rail",
+      "name": "27 Bottom Info Rail",
+      "file": "assets/css/themes/27_BOTTOM_INFO_RAIL.css"
+    },
+    {
+      "id": "28_left_rail_compact",
+      "name": "28 Left Rail Compact",
+      "file": "assets/css/themes/28_LEFT_RAIL_COMPACT.css"
+    },
+    {
+      "id": "29_tabbed_header",
+      "name": "29 Tabbed Header",
+      "file": "assets/css/themes/29_TABBED_HEADER.css"
+    },
+    {
+      "id": "30_console_columns",
+      "name": "30 Console Columns",
+      "file": "assets/css/themes/30_CONSOLE_COLUMNS.css"
     }
   ]
 }
