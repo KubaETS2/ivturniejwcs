@@ -773,3 +773,10 @@ input,select,textarea,.field input,.field textarea{border-radius:12px!important}
 body{
   padding-top:18px!important;
 }
+
+
+/* WIĘKSZY ODSTĘP: treść strony ma zaczynać się wyraźnie pod fixed dockiem.
+   Navbar ma ok. 78 px wysokości; 55 px dodatkowego luzu oddziela go od nagłówka. */
+main.wrap{
+  padding-top:55px!important;
+}
