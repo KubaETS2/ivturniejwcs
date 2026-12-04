@@ -1,0 +1,92 @@
+/* 10 VOID MONOLITH — monumentalny, brutalistyczny układ dark */
+:root{--bg:#08090b;--panel:#141619;--line:#34383d;--purple:#f04b38;--pale:#ff9a76;--white:#f1f0eb;--muted:#9a9b9d;--green:#8ad6a4;--red:#ff5e63}
+*{box-sizing:border-box}
+html,body{height:auto;min-height:100%;overflow-x:hidden;overflow-y:auto;scroll-behavior:smooth}
+body{margin:0;background:#08090b;color:#f1f0eb;font-family:Arial,Helvetica,sans-serif}
+a{color:#ff9a76}
+.wrap{max-width:1600px;margin:0 auto;padding:0 42px}
+nav{background:#08090bf5!important;border-bottom:1px solid #34383d!important}
+.logo{border-radius:0!important;background:#f04b38!important;box-shadow:none!important}
+.navlinks a{color:#aaa}.navlinks a:hover,.navlinks a.active{color:#fff;border-color:#f04b38!important}
+h1,h2,h3{font-family:Arial,Helvetica,sans-serif;text-transform:uppercase;letter-spacing:-.075em;line-height:.84;font-weight:1000}
+h1{font-size:clamp(58px,10vw,150px)}h1 span{color:#f04b38;display:block}
+h2{font-size:clamp(34px,5vw,68px)}h3{font-size:25px}
+.eyebrow{color:#f04b38;font-size:10px;letter-spacing:.24em;font-weight:900}.dot{background:#f04b38}
+.iv-page-home .hero{padding:56px 0 36px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(250px,.6fr);gap:0;align-items:stretch}
+.iv-page-home .hero>div:first-child{padding:38px 35px 34px 0;border-top:8px solid #f04b38;border-bottom:1px solid #34383d}
+.iv-page-home .hero-art{min-height:0;aspect-ratio:3/4;border:1px solid #34383d;border-radius:0;background:#17191c;overflow:hidden}
+.iv-page-home .hero-banner-img{width:100%;height:100%;object-fit:cover;filter:grayscale(.45) contrast(1.15)}
+.iv-page-home .lead{max-width:650px;color:#a6a6a4;line-height:1.8}
+.btn,button,input[type=submit]{background:#f04b38;color:#08090b;border:1px solid #f04b38;border-radius:0;font-weight:1000;text-transform:uppercase;box-shadow:none}
+.btn:hover,button:hover,input[type=submit]:hover{background:#fff;border-color:#fff}
+.btn.ghost{background:transparent;color:#f1f0eb;border-color:#666}
+.iv-page-home .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin:0 0 44px;border-top:1px solid #34383d;border-bottom:1px solid #34383d}
+.iv-page-home .stat{padding:26px 20px;border:0;border-right:1px solid #34383d;border-radius:0;background:transparent}
+.iv-page-home .stat strong{font-size:52px;font-weight:1000;color:#f04b38}.iv-page-home .stat span{color:#8f9193;font-size:9px;letter-spacing:.18em}
+.iv-page-home #twitch-live{padding:24px 0 46px}.iv-page-home #twitch-live .head{border-bottom:6px solid #f04b38;padding-bottom:18px}
+.iv-page-home .twitch-embed{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:8px}
+.iv-page-home .twitch-player,.iv-page-home .twitch-chat{border:1px solid #34383d;border-radius:0;background:#000}.iv-page-home .twitch-chat{min-height:400px}
+.iv-page-home #zapisy .twitch{padding:28px;border:1px solid #f04b38;border-radius:0;background:#17191c}
+.panel,.round,.match,.result,.teamcard{background:#141619;border:1px solid #34383d;border-radius:0;box-shadow:none}
+.panel{padding:24px}.round{padding:18px;border-top:5px solid #f04b38}
+.round h3,.scorebig{color:#ff9a76}.match,.result,.teamcard{background:#0d0f11;color:#eee}
+.teamline{color:#ddd}.teamline+.teamline{border-top:1px solid #34383d}
+input,select,textarea,.field input,.field textarea{background:#0d0f11!important;color:#f1f0eb!important;border:1px solid #55595e!important;border-radius:0!important}
+label,.field label{color:#c1c1be}.notice{background:#291614;border:1px solid #8e3a2e;color:#ffb4a0;border-radius:0}
+.tabs button{background:#141619;border:1px solid #55595e;color:#ddd;border-radius:0}.tabs button.active{background:#f04b38;color:#08090b;border-color:#f04b38}
+footer{background:#050607;border-top:1px solid #34383d;color:#858789}
+@media(max-width:760px){.wrap{padding:0 17px}.iv-page-home .hero{grid-template-columns:1fr;padding-top:28px}.iv-page-home .hero>div:first-child{grid-row:2;padding:22px 0}.iv-page-home .hero-art{grid-row:1;aspect-ratio:16/9}.iv-page-home h1{font-size:clamp(50px,14vw,82px)}.iv-page-home .stats{grid-template-columns:1fr}.iv-page-home .stat{border-right:0;border-bottom:1px solid #34383d}.iv-page-home .twitch-embed{grid-template-columns:1fr}.iv-page-home .twitch-chat{height:400px}.rounds,.grid2,.results,.teamlist{grid-template-columns:1fr}.head{align-items:flex-start;flex-direction:column}}
+
+
+/* ARCHIVE READABILITY PATCH — readable edition labels and metadata */
+.archive-edition-card,
+.archive-edition-head,
+.archive-edition-card-main,
+.archive-edition-meta,
+.archive-format-tag{
+  color:#f3f5fa!important;
+}
+.archive-edition-card .eyebrow,
+.archive-edition-head .eyebrow,
+.archive-edition-card-main .eyebrow{
+  display:block!important;
+  color:#fff!important;
+  font-size:13px!important;
+  line-height:1.35!important;
+  font-weight:900!important;
+  letter-spacing:.12em!important;
+  opacity:1!important;
+  text-shadow:0 1px 3px rgba(0,0,0,.8)!important;
+}
+.archive-edition-meta,
+.archive-edition-head .note{
+  color:#e0e7f1!important;
+  opacity:1!important;
+  font-size:12px!important;
+  font-weight:600!important;
+  line-height:1.65!important;
+  text-shadow:0 1px 2px rgba(0,0,0,.7)!important;
+}
+.archive-format-tag{
+  color:#fff!important;
+  opacity:1!important;
+  font-size:11px!important;
+  font-weight:900!important;
+  text-shadow:0 1px 3px rgba(0,0,0,.65)!important;
+}
+.archive-edition-card{min-height:82px}
+.archive-back{
+  color:#fff!important;
+  font-weight:800!important;
+  text-shadow:0 1px 3px rgba(0,0,0,.8)!important;
+}
+.tourney-accordion>summary,
+.tourney-accordion .archive-section-title{
+  color:#f7f8fb!important;
+  opacity:1!important;
+}
+.archive-edition-card:focus-visible,
+.archive-back:focus-visible{
+  outline:2px solid currentColor!important;
+  outline-offset:3px!important;
+}

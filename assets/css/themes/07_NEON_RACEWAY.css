@@ -56,3 +56,57 @@ h3{font-size:24px}
 .tabs button.active{background:#c7ff36;color:#080d14;border-color:#c7ff36}
 footer{background:#05080e;border-top:1px solid #c7ff36;color:#8796a8}
 @media(max-width:760px){.wrap{padding:0 16px}#site-navbar .site-nav .inner{padding:10px 16px}.iv-page-home .hero{padding-top:20px}.iv-page-home .hero-art{height:300px}.iv-page-home .hero>div:first-child{padding:0 18px 22px}.iv-page-home h1{font-size:clamp(46px,13vw,72px)}.iv-page-home .stats{grid-template-columns:1fr}.iv-page-home .twitch-embed{grid-template-columns:1fr}.iv-page-home .twitch-chat{height:420px}.rounds,.grid2,.results,.teamlist{grid-template-columns:1fr}.head{align-items:flex-start;flex-direction:column}}
+
+
+/* ARCHIVE READABILITY PATCH — readable edition labels and metadata */
+.archive-edition-card,
+.archive-edition-head,
+.archive-edition-card-main,
+.archive-edition-meta,
+.archive-format-tag{
+  color:#f3f5fa!important;
+}
+.archive-edition-card .eyebrow,
+.archive-edition-head .eyebrow,
+.archive-edition-card-main .eyebrow{
+  display:block!important;
+  color:#fff!important;
+  font-size:13px!important;
+  line-height:1.35!important;
+  font-weight:900!important;
+  letter-spacing:.12em!important;
+  opacity:1!important;
+  text-shadow:0 1px 3px rgba(0,0,0,.8)!important;
+}
+.archive-edition-meta,
+.archive-edition-head .note{
+  color:#e0e7f1!important;
+  opacity:1!important;
+  font-size:12px!important;
+  font-weight:600!important;
+  line-height:1.65!important;
+  text-shadow:0 1px 2px rgba(0,0,0,.7)!important;
+}
+.archive-format-tag{
+  color:#fff!important;
+  opacity:1!important;
+  font-size:11px!important;
+  font-weight:900!important;
+  text-shadow:0 1px 3px rgba(0,0,0,.65)!important;
+}
+.archive-edition-card{min-height:82px}
+.archive-back{
+  color:#fff!important;
+  font-weight:800!important;
+  text-shadow:0 1px 3px rgba(0,0,0,.8)!important;
+}
+.tourney-accordion>summary,
+.tourney-accordion .archive-section-title{
+  color:#f7f8fb!important;
+  opacity:1!important;
+}
+.archive-edition-card:focus-visible,
+.archive-back:focus-visible{
+  outline:2px solid currentColor!important;
+  outline-offset:3px!important;
+}

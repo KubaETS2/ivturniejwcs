@@ -30,3 +30,57 @@ footer{background:#060d18;border-top:1px solid #233a5c;color:#8da5c4}
 #twitch-live .twitch-player,#twitch-live .twitch-chat{border:1px solid #167fa4;border-radius:5px}
 html,body{min-height:100%;height:auto;overflow-x:hidden;overflow-y:auto}
 @media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:36px}.hero-art{min-height:210px}.rounds{grid-template-columns:1fr}}
+
+
+/* ARCHIVE READABILITY PATCH — readable edition labels and metadata */
+.archive-edition-card,
+.archive-edition-head,
+.archive-edition-card-main,
+.archive-edition-meta,
+.archive-format-tag{
+  color:#f3f5fa!important;
+}
+.archive-edition-card .eyebrow,
+.archive-edition-head .eyebrow,
+.archive-edition-card-main .eyebrow{
+  display:block!important;
+  color:#fff!important;
+  font-size:13px!important;
+  line-height:1.35!important;
+  font-weight:900!important;
+  letter-spacing:.12em!important;
+  opacity:1!important;
+  text-shadow:0 1px 3px rgba(0,0,0,.8)!important;
+}
+.archive-edition-meta,
+.archive-edition-head .note{
+  color:#e0e7f1!important;
+  opacity:1!important;
+  font-size:12px!important;
+  font-weight:600!important;
+  line-height:1.65!important;
+  text-shadow:0 1px 2px rgba(0,0,0,.7)!important;
+}
+.archive-format-tag{
+  color:#fff!important;
+  opacity:1!important;
+  font-size:11px!important;
+  font-weight:900!important;
+  text-shadow:0 1px 3px rgba(0,0,0,.65)!important;
+}
+.archive-edition-card{min-height:82px}
+.archive-back{
+  color:#fff!important;
+  font-weight:800!important;
+  text-shadow:0 1px 3px rgba(0,0,0,.8)!important;
+}
+.tourney-accordion>summary,
+.tourney-accordion .archive-section-title{
+  color:#f7f8fb!important;
+  opacity:1!important;
+}
+.archive-edition-card:focus-visible,
+.archive-back:focus-visible{
+  outline:2px solid currentColor!important;
+  outline-offset:3px!important;
+}

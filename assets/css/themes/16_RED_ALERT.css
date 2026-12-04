@@ -1,0 +1,15 @@
+/* 16 RED ALERT — czerwony pulpit operacyjny, menu jako pasek statusu */
+:root{--bg:#10090d;--panel:#1d1118;--line:#492530;--accent:#ff465d;--text:#fff1f2;--muted:#c19ca4}
+*{box-sizing:border-box}html,body{height:auto;min-height:100%;overflow-x:hidden;overflow-y:auto}
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,#4a1623,transparent 45%),#10090d;color:var(--text);font-family:Inter,Arial,sans-serif}
+.wrap{max-width:1360px;margin:auto;padding:0 30px}
+nav.site-nav{background:#170d12!important;border-bottom:2px solid #ff465d!important}
+.site-nav .inner{gap:12px}.site-nav .logo{border-radius:4px!important;background:#ff465d!important}.navlinks a{color:#d8b8bf!important;font-weight:900}.navlinks a:hover,.navlinks a.active{background:#3a1722;color:#fff!important;border-color:#ff465d!important}
+.hero{padding:45px 0 25px;display:grid;grid-template-columns:1fr;gap:18px}.hero>div:first-child{order:2;padding:20px 0}.hero-art{order:1;height:clamp(210px,30vw,370px);border:1px solid #713041;border-radius:4px;overflow:hidden;background:#1d1118}.hero-banner-img{width:100%;height:100%;object-fit:cover;filter:contrast(1.12) saturate(.8)}
+.hero h1{font-size:clamp(48px,7vw,96px);line-height:.9;letter-spacing:-.07em}.hero h1 span{color:#ff465d}.eyebrow{color:#ff7b8b;letter-spacing:.2em}.btn,button{background:#ff465d;color:#19080d;border:0;border-radius:4px;font-weight:950}.btn.ghost{background:transparent;border:1px solid #a83b50;color:#ff9ba8}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stat,.panel,.round,.match,.team-card,.result{background:#1d1118;border:1px solid #492530;border-radius:5px}.stat{padding:18px;border-top:3px solid #ff465d}.stat strong,.round h3,.scorebig{color:#ff7b8b}
+#twitch-live .twitch-embed{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:8px}.twitch-player,.twitch-chat{border:1px solid #713041;border-radius:4px;background:#050304}.twitch-chat{min-height:380px}
+input,select,textarea{background:#160b10!important;color:#fff1f2!important;border:1px solid #713041!important;border-radius:4px!important}label{color:#e5bfc6}
+.notice{background:#3a1722;border:1px solid #a83b50;color:#ffc0c8}.tabs button{background:#1d1118;color:#e5bfc6;border:1px solid #713041;border-radius:4px}.tabs button.active{background:#ff465d;color:#19080d}
+footer{background:#0a0508;border-top:1px solid #492530;color:#a47f87}
+@media(max-width:760px){.wrap{padding:0 16px}.hero{padding-top:25px}.hero-art{height:200px}.stats,.rounds,.grid2{grid-template-columns:1fr}#twitch-live .twitch-embed{grid-template-columns:1fr}.twitch-chat{height:400px}}
