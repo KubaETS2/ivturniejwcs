@@ -1,0 +1,272 @@
+/*
+  IVCS — COMMAND CENTER / LAYOUT REDESIGN
+  Alternatywny układ: pionowa nawigacja, szeroka przestrzeń robocza,
+  sekcje jak w centrum dowodzenia turniejem. CSS-only.
+  Instalacja: assets/css/themes/command-center.css
+*/
+
+:root{
+  --bg:#080d16;
+  --surface:#101a29;
+  --surface-2:#142237;
+  --line:#263b55;
+  --accent:#f0a52b;
+  --accent-2:#55d6d0;
+  --text:#edf4fc;
+  --muted:#91a5bd;
+  --good:#61d6a5;
+  --bad:#ff7185;
+  --sidebar:250px;
+}
+
+*{box-sizing:border-box}
+html{min-height:100%;height:auto;overflow-x:hidden;overflow-y:auto;scroll-behavior:smooth;scrollbar-color:#45617e #080d16}
+body{
+  min-height:100vh;height:auto;margin:0;overflow-x:hidden;overflow-y:auto;
+  color:var(--text);
+  background:
+    radial-gradient(ellipse at 75% 0%,rgba(28,85,116,.22),transparent 35%),
+    linear-gradient(145deg,#080d16 0%,#0a1320 52%,#080d16 100%);
+  font-family:Inter,Arial,sans-serif;
+}
+body:before{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.22;
+  background-image:linear-gradient(rgba(120,160,195,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(120,160,195,.045) 1px,transparent 1px);
+  background-size:34px 34px;
+}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1420px,calc(100% - 64px));max-width:1420px;margin:0 auto;padding:0}
+
+/* ========== NAWIGACJA: z poziomej na pionową ========== */
+#site-navbar{position:relative;z-index:50}
+.site-nav{
+  position:fixed!important;left:0;top:0;bottom:0;width:var(--sidebar);height:100vh!important;
+  display:block!important;padding:28px 18px 22px;
+  background:linear-gradient(180deg,#101d2d 0%,#0b1421 100%)!important;
+  border:0!important;border-right:1px solid #2a405a!important;
+  box-shadow:12px 0 42px rgba(0,0,0,.24);backdrop-filter:none!important;
+  overflow-y:auto;overflow-x:hidden;
+}
+.site-nav .inner{
+  width:100%!important;height:100%;padding:0!important;margin:0!important;
+  display:flex!important;flex-direction:column!important;align-items:stretch!important;
+  justify-content:flex-start!important;gap:28px;
+}
+.site-nav .brand{
+  min-height:64px;display:flex;align-items:center;gap:13px;
+  padding:0 6px 22px;border-bottom:1px solid #2a405a;
+  color:#fff;font-size:15px;letter-spacing:.04em;
+}
+.site-nav .brand small{font-size:9px;letter-spacing:1.6px;color:#8da5bd;margin-top:5px}
+.site-nav .logo{
+  width:48px!important;height:48px!important;min-width:48px!important;
+  border:2px solid var(--accent)!important;border-radius:13px!important;
+  box-shadow:0 0 22px rgba(240,165,43,.2)!important;background:#101a29!important;
+}
+.site-nav .navlinks{
+  display:flex!important;flex-direction:column!important;align-items:stretch!important;
+  gap:7px!important;width:100%;color:#a9bdd2;font-size:11px;font-weight:800;
+}
+.site-nav .navlinks:before{
+  content:"NAWIGACJA";display:block;margin:0 10px 8px;
+  color:#5f7894;font-size:9px;letter-spacing:2px;
+}
+.site-nav .navlinks a{
+  display:flex;align-items:center;min-height:43px;padding:0 12px!important;
+  border:1px solid transparent!important;border-radius:9px;
+  color:#a9bdd2;letter-spacing:.055em;transition:.18s ease;
+}
+.site-nav .navlinks a:before{
+  content:"";width:6px;height:6px;margin-right:12px;border-radius:2px;
+  background:#526b85;transform:rotate(45deg);transition:.18s ease;
+}
+.site-nav .navlinks a:hover,.site-nav .navlinks a.active{
+  color:#fff;background:#1a2b40;border-color:#2b4662!important;
+}
+.site-nav .navlinks a:hover:before,.site-nav .navlinks a.active:before{background:var(--accent);box-shadow:0 0 10px var(--accent)}
+.site-nav .nav-actions{margin-top:auto;display:flex;flex-direction:column;gap:9px;padding-top:20px;border-top:1px solid #2a405a}
+.site-nav .nav-actions .btn{width:100%;min-height:42px}
+.site-nav .nav-toggle{display:none!important}
+
+/* Cała zawartość odsunięta od bocznego panelu */
+body:not(.page-index) main,
+body:not(.page-index) footer{margin-left:var(--sidebar)}
+body:not(.page-index) main{min-height:calc(100vh - 80px);padding:30px 0 70px}
+body:not(.page-index) footer{padding:24px 0;background:#09121e;border-top:1px solid #263b55}
+body:not(.page-index) .foot{width:min(1420px,calc(100% - 64px))}
+
+/* ========== STRONA GŁÓWNA: dashboard ========== */
+.page-home main.wrap{
+  width:min(1420px,calc(100% - 64px));max-width:1420px;
+  margin-left:calc(var(--sidebar) + 32px);margin-right:32px;
+  display:grid;grid-template-columns:minmax(0,1.35fr) minmax(300px,.65fr);
+  grid-template-areas:"hero hero" "stats stats" "live live" "signup signup";
+  column-gap:22px;row-gap:0;
+}
+.page-home .hero{
+  grid-area:hero;display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,.9fr);
+  gap:34px;align-items:center;padding:46px 0 28px;
+}
+.page-home .hero>div:first-child{padding:28px 0}
+.page-home .hero .eyebrow{color:var(--accent);font-size:10px;letter-spacing:2.5px}
+.page-home h1{
+  max-width:760px;margin:18px 0 20px;font-family:Inter,Arial,sans-serif;
+  font-size:clamp(48px,5.4vw,82px);font-weight:900;line-height:.98;letter-spacing:-.065em;
+}
+.page-home h1 span{display:inline;color:var(--accent);white-space:normal}
+.page-home .lead{max-width:650px;color:#a8bbcf;font-size:15px;line-height:1.85}
+.page-home .actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
+.page-home .hero-art{
+  min-height:0;aspect-ratio:16/10;padding:12px;overflow:hidden;
+  border:1px solid #38516d;border-radius:18px;
+  background:linear-gradient(145deg,#1b3148,#0e1928);
+  box-shadow:0 24px 60px rgba(0,0,0,.3),0 0 36px rgba(85,214,208,.06);
+}
+.page-home .hero-banner-img{width:100%;height:100%;display:block;object-fit:contain;border-radius:10px}
+.page-home .stats{
+  grid-area:stats;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:12px;margin:8px 0 28px;
+}
+.page-home .stat{
+  position:relative;min-height:112px;padding:20px 22px 18px 26px;
+  display:flex;flex-direction:column;justify-content:center;gap:7px;
+  border:1px solid #2b425d;border-radius:12px;
+  background:linear-gradient(125deg,#14243a,#0e1928);
+}
+.page-home .stat:before{content:"";position:absolute;left:0;top:16px;bottom:16px;width:3px;border-radius:3px;background:var(--accent)}
+.page-home .stat strong{font-family:Inter,Arial,sans-serif;font-size:34px;font-weight:900;color:#fff;line-height:1}
+.page-home .stat span{font-size:9px;letter-spacing:1.5px;color:#8fa7c0}
+.page-home #twitch-live{grid-area:live;padding:28px 0 35px;min-width:0}
+.page-home #twitch-live .head{
+  display:flex;align-items:end;justify-content:space-between;gap:20px;
+  padding:0 0 16px;margin:0 0 16px;border-bottom:1px solid #2a405a;
+}
+.page-home #twitch-live .head h2{font:900 clamp(27px,3vw,40px)/1 Inter,Arial,sans-serif;letter-spacing:-.04em}
+.page-home #twitch-live .head p{font-size:12px;color:#8fa7c0}
+.page-home #twitch-live .twitch-embed{
+  display:grid;grid-template-columns:minmax(0,1fr) 310px;gap:12px;width:100%;
+}
+.page-home #twitch-live .twitch-player,
+.page-home #twitch-live .twitch-chat{
+  min-width:0;min-height:0;height:auto;aspect-ratio:16/9;
+  overflow:hidden;border:1px solid #2b425d;border-radius:12px;background:#050a11;
+}
+.page-home #twitch-live .twitch-chat{aspect-ratio:auto;height:100%;min-height:390px}
+.page-home #twitch-live iframe{display:block;width:100%;height:100%;border:0}
+.page-home #zapisy{grid-area:signup;padding:10px 0 55px}
+.page-home #zapisy .twitch{
+  display:flex;justify-content:space-between;align-items:center;gap:24px;
+  padding:26px 30px;border:1px solid #38516d;border-radius:14px;
+  background:linear-gradient(105deg,#172b40,#102031 65%,#16333c);
+}
+.page-home #zapisy h3{font:800 22px/1.15 Inter,Arial,sans-serif;color:#fff;margin:9px 0}
+.page-home #zapisy p{color:#9db1c7;line-height:1.6}
+.page-home footer{margin-left:var(--sidebar);background:#09121e;border-top:1px solid #263b55}
+.page-home .foot{width:min(1420px,calc(100% - 64px))}
+
+/* ========== SYSTEM WIZUALNY ========== */
+h1,h2,h3{font-family:Inter,Arial,sans-serif;letter-spacing:-.045em;line-height:1.05}
+h2{font-size:clamp(28px,3vw,42px);font-weight:900}
+h3{font-weight:800}
+.eyebrow{color:var(--accent);font-size:10px;font-weight:800;letter-spacing:2px}
+.dot{background:var(--accent);box-shadow:0 0 12px rgba(240,165,43,.55)}
+.btn,button,input[type=submit]{
+  display:inline-flex;align-items:center;justify-content:center;min-height:40px;
+  padding:10px 15px;border:1px solid transparent;border-radius:8px;
+  background:var(--accent);color:#101722;font-size:11px;font-weight:900;
+  letter-spacing:.04em;cursor:pointer;transition:transform .16s ease,filter .16s ease;
+}
+.btn:hover,button:hover,input[type=submit]:hover{filter:brightness(1.1);transform:translateY(-1px)}
+.btn.ghost{background:#15263a;border-color:#38516d;color:#dce9f7}
+.panel,.round,.match,.result,.teamcard,.stat,.twitch{
+  background:linear-gradient(145deg,#122136,#0d1827);
+  border:1px solid #2a405a;border-radius:12px;
+  box-shadow:0 12px 32px rgba(0,0,0,.16);
+}
+.panel{padding:22px}
+.head{align-items:end;padding-bottom:15px;margin-bottom:20px;border-bottom:1px solid #2a405a}
+.head h2{margin-top:8px}
+.head p,.note,.status{color:var(--muted)}
+.rounds{gap:14px}
+.round{padding:17px}
+.round h3{color:var(--accent);font-size:18px;margin-bottom:13px}
+.match{padding:13px;margin:9px 0;background:#0a1421}
+.teamline{color:#d8e4f1}
+.teamline+.teamline{border-top:1px solid #263b55}
+.winner,.status.ok{color:var(--good)}
+.scorebig{color:var(--accent);font-weight:900}
+.results,.teamlist{gap:12px}
+.result,.teamcard{padding:16px;background:#101d2d}
+.result small,.teamcard small,.tag{color:#8fa7c0}
+.grid2{gap:18px}
+.field{margin:14px 0}
+.field label,label{color:#b9cadd;font-size:11px;font-weight:800}
+input,select,textarea,.field input,.field textarea{
+  width:100%;background:#091321!important;color:#edf4fc!important;
+  border:1px solid #304862!important;border-radius:8px!important;
+  padding:12px!important;outline:none;
+}
+input:focus,select:focus,textarea:focus,.field input:focus,.field textarea:focus{
+  border-color:var(--accent)!important;box-shadow:0 0 0 3px rgba(240,165,43,.13)!important;
+}
+.notice{background:#2b2417;border:1px solid #735527;color:#ffe0a2;border-radius:9px}
+.tabs button{background:#14243a;color:#a9bdd2;border:1px solid #304862;border-radius:8px}
+.tabs button.active{background:#f0a52b;color:#101722;border-color:#f0a52b}
+footer{color:#71869d}
+table{width:100%;border-collapse:collapse;color:#dce8f5}
+th{background:#172a40;color:#f0b54c;text-align:left;font-size:10px;letter-spacing:.08em;text-transform:uppercase}
+th,td{padding:11px 12px;border-bottom:1px solid #263b55}
+tr:hover td{background:rgba(85,214,208,.035)}
+
+/* ========== PRZEWIJANIE I WIDOKI WĘŻSZE ========== */
+html,body{height:auto;min-height:100%;overflow-x:hidden;overflow-y:auto}
+main{min-height:0}
+#site-navbar .site-nav{overscroll-behavior:contain}
+@media(max-width:1050px){
+  :root{--sidebar:220px}
+  .page-home main.wrap{width:calc(100% - var(--sidebar) - 44px);margin-left:calc(var(--sidebar) + 22px);margin-right:22px}
+  .page-home .hero{grid-template-columns:1fr;gap:20px}
+  .page-home .hero-art{max-width:720px}
+  .page-home #twitch-live .twitch-embed{grid-template-columns:minmax(0,1fr) 260px}
+}
+@media(max-width:760px){
+  :root{--sidebar:0px}
+  .site-nav{
+    position:sticky!important;top:0;bottom:auto;width:100%;height:auto!important;
+    padding:10px 14px;background:#101d2d!important;border-right:0!important;
+    border-bottom:1px solid #2a405a!important;overflow:visible;
+  }
+  .site-nav .inner{height:auto;display:grid!important;grid-template-columns:1fr auto;gap:10px!important}
+  .site-nav .brand{min-height:46px;padding:0;border:0}
+  .site-nav .logo{width:38px!important;height:38px!important;min-width:38px!important}
+  .site-nav .nav-toggle{
+    display:block!important;grid-column:2;grid-row:1;align-self:center;
+    width:42px;min-height:40px;background:#1a2b40;color:#fff;border:1px solid #38516d;
+  }
+  .site-nav .navlinks{
+    display:none!important;grid-column:1/-1;grid-row:2;gap:4px!important;
+    padding:8px 0 4px;border-top:1px solid #2a405a;
+  }
+  .site-nav.menu-open .navlinks{display:flex!important}
+  .site-nav .navlinks a{min-height:38px}
+  .site-nav .nav-actions{grid-column:1/-1;grid-row:3;display:flex;flex-direction:row;margin:0;padding:8px 0 0}
+  .site-nav .nav-actions .btn{width:auto;flex:1}
+  body:not(.page-index) main,body:not(.page-index) footer,
+  .page-home footer{margin-left:0}
+  body:not(.page-index) main{padding:16px 0 45px}
+  .wrap,body:not(.page-index) .foot,.page-home .foot{width:calc(100% - 32px)}
+  .page-home main.wrap{width:calc(100% - 32px);margin:0 auto;display:block}
+  .page-home .hero{padding:28px 0 20px;grid-template-columns:1fr}
+  .page-home h1{font-size:clamp(42px,12vw,66px)}
+  .page-home .stats{grid-template-columns:1fr;gap:8px;margin:10px 0 18px}
+  .page-home .stat{min-height:82px;padding:15px 18px}
+  .page-home #twitch-live{padding:20px 0}
+  .page-home #twitch-live .head{align-items:flex-start;flex-direction:column}
+  .page-home #twitch-live .twitch-embed{grid-template-columns:1fr}
+  .page-home #twitch-live .twitch-player{aspect-ratio:16/9;height:auto}
+  .page-home #twitch-live .twitch-chat{height:420px;min-height:420px}
+  .page-home #zapisy .twitch{align-items:flex-start;flex-direction:column;padding:20px}
+  .rounds,.grid2,.results,.teamlist{grid-template-columns:1fr}
+  .head{align-items:flex-start;flex-direction:column}
+  .foot{gap:8px;flex-direction:column}
+}
