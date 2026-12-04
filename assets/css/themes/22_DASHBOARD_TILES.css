@@ -1,0 +1,20 @@
+/* DASHBOARD TILES — główna strona jako pulpit z kaflami */
+:root{--accent:#5ce1c6;--bg:#071411;--surface:#10221e;--line:#24483f}
+body{background:#071411!important;color:#e5fff7!important}
+.wrap{max-width:1600px!important;padding:0 28px!important}
+#site-navbar .site-nav{background:#0b1c18!important;border-bottom:1px solid #24483f!important}
+.site-nav .inner{min-height:62px;gap:18px}
+.site-nav .navlinks{margin-left:auto}
+.hero{display:grid!important;grid-template-columns:1.2fr .8fr!important;gap:22px!important;align-items:stretch;padding:34px 0!important}
+.hero>div:first-child,.hero-art{background:#10221e;border:1px solid #285247;border-radius:16px;padding:32px!important}
+.hero h1{font-size:clamp(42px,5vw,76px)!important;line-height:.98!important}
+.hero-art{height:auto!important;min-height:300px;overflow:hidden}
+.hero-banner-img{object-fit:cover!important}
+.stats{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:14px!important}
+.stat,.panel,.card,.match-card,.archive-card{background:#10221e!important;border:1px solid #285247!important;border-radius:14px!important;box-shadow:0 12px 30px #0004}
+.stat{padding:22px!important}
+main.wrap>section{margin-bottom:24px}
+.teamlist,.results,.rounds{gap:14px!important}
+.team-card,.result,.round{border-radius:12px!important}
+@media(max-width:900px){.hero{grid-template-columns:1fr!important}.stats{grid-template-columns:repeat(2,1fr)!important}}
+@media(max-width:560px){.stats{grid-template-columns:1fr!important}}

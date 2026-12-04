@@ -1,0 +1,19 @@
+/* EDITORIAL SPLIT — wąska kolumna tekstu + szeroka kolumna wizualna */
+:root{--accent:#d8b477;--bg:#11110f;--surface:#1b1a17;--line:#454034}
+body{background:#11110f!important;color:#eee9df!important}
+.wrap{max-width:1480px!important;padding:0 5vw!important}
+#site-navbar .site-nav{background:#171612!important;border-bottom:1px solid #494235!important}
+.site-nav .inner{max-width:1480px;margin:auto;min-height:76px;gap:30px}
+.site-nav .navlinks{margin-left:auto;gap:22px}
+.site-nav .navlinks a{font-size:11px;letter-spacing:.13em;text-transform:uppercase}
+.hero{display:grid!important;grid-template-columns:minmax(320px,.82fr) minmax(480px,1.18fr)!important;align-items:center;gap:7vw!important;padding:9vh 0 7vh!important}
+.hero>div:first-child{max-width:560px}
+.hero h1{font-family:Georgia,serif!important;font-size:clamp(54px,7vw,112px)!important;line-height:.91!important;letter-spacing:-.06em}
+.hero-art{height:clamp(360px,48vw,650px)!important;border-radius:2px!important}
+.hero-banner-img{object-fit:cover!important}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:0!important;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{border:0!important;border-right:1px solid var(--line)!important;border-radius:0!important;padding:25px!important}
+.stat:last-child{border-right:0!important}
+.panel,.card,.match-card,.archive-card{border-radius:2px!important;background:#1b1a17!important;border:1px solid var(--line)!important}
+h2,h3{font-family:Georgia,serif!important}
+@media(max-width:850px){.hero{grid-template-columns:1fr!important;gap:28px!important}.hero-art{height:260px!important}}
