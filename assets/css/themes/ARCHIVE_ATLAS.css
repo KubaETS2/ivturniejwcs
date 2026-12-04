@@ -1,0 +1,59 @@
+/* ARCHIVE ATLAS — portal z dolnym dockiem i układem kart-katalogu */
+:root{--bg:#111319;--panel:#1b2029;--line:#343c49;--purple:#7e9cff;--pale:#b9c9ff;--white:#f1f3f8;--muted:#9aa3b2;--green:#69d7ad;--red:#ff788b}
+*{box-sizing:border-box}
+html,body{height:auto;min-height:100%;overflow-x:hidden;overflow-y:auto;scroll-behavior:smooth}
+body{margin:0;padding-bottom:76px;background:radial-gradient(ellipse at 50% -20%,#2b3654,transparent 48%),#111319;color:#f1f3f8;font-family:Inter,Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1220px;margin:0 auto;padding:0 28px}
+#site-navbar nav.site-nav{position:fixed;left:50%;bottom:16px;top:auto;transform:translateX(-50%);z-index:1000;width:min(940px,calc(100% - 28px));height:auto;min-height:66px;background:rgba(22,27,37,.96);border:1px solid #4b5872;border-radius:18px;box-shadow:0 18px 55px #0009;backdrop-filter:blur(20px)}
+#site-navbar .site-nav .inner{width:100%;max-width:none;padding:9px 13px;gap:12px}
+#site-navbar .brand{gap:8px;font-size:12px;white-space:nowrap}
+#site-navbar .brand small{font-size:7px;color:#aab6cb;letter-spacing:1.3px}
+#site-navbar .logo{width:38px;height:38px;border-radius:12px;background:#7e9cff;box-shadow:0 0 18px #7e9cff44}
+#site-navbar .navlinks{flex:1;justify-content:center;gap:3px;flex-wrap:wrap}
+#site-navbar .navlinks a{padding:9px 8px;border:0;border-radius:9px;color:#aeb8c9;font-size:9px;font-weight:800}
+#site-navbar .navlinks a:hover,#site-navbar .navlinks a.active{background:#303b52;color:#fff}
+#site-navbar .nav-actions .btn{padding:9px 12px;border-radius:10px;background:#7e9cff;color:#101522}
+#site-navbar .nav-actions .btn.ghost{background:#252d3b;border:1px solid #46536a;color:#eaf0ff}
+h1,h2,h3{font-family:Inter,Arial,sans-serif;letter-spacing:-.055em;line-height:1}
+h1{font-size:clamp(48px,7vw,88px);font-weight:900}
+h1 span{color:#b9c9ff}
+h2{font-size:clamp(30px,4vw,46px);font-weight:900}
+h3{font-size:22px;font-weight:850}
+.eyebrow{color:#b9c9ff;font-size:9px;letter-spacing:.19em;font-weight:900}
+.dot{background:#7e9cff;box-shadow:0 0 12px #7e9cff}
+.iv-page-home .hero{padding:56px 0 26px;display:grid;grid-template-columns:1fr;gap:22px}
+.iv-page-home .hero>div:first-child{text-align:center;max-width:900px;margin:0 auto}
+.iv-page-home .hero .eyebrow,.iv-page-home .hero .actions{justify-content:center}
+.iv-page-home .hero h1{max-width:900px;margin:20px auto}
+.iv-page-home .lead{max-width:680px;margin:0 auto;color:#aab4c4;line-height:1.8}
+.iv-page-home .hero-art{grid-row:2;min-height:0;height:clamp(210px,28vw,360px);border:1px solid #46536a;border-radius:22px;background:#1a2231;overflow:hidden}
+.iv-page-home .hero-banner-img{width:100%;height:100%;object-fit:cover}
+.btn,button,input[type=submit]{border-radius:11px;background:#7e9cff;color:#101522;border:1px solid #7e9cff;font-weight:850}
+.btn:hover,button:hover,input[type=submit]:hover{background:#b9c9ff;border-color:#b9c9ff}
+.btn.ghost{background:#222a38;border-color:#46536a;color:#e5ebf7}
+.iv-page-home .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:14px 0 36px}
+.iv-page-home .stat{padding:22px;border:1px solid #343f52;border-radius:16px;background:linear-gradient(145deg,#202a3b,#171d28);text-align:center;box-shadow:0 12px 28px #0003}
+.iv-page-home .stat strong{font:900 38px Inter;color:#b9c9ff}
+.iv-page-home .stat span{font-size:9px;letter-spacing:.14em;color:#9aa8bd}
+.iv-page-home #twitch-live{padding:20px 0 40px}
+.iv-page-home #twitch-live .head{justify-content:center;text-align:center;flex-direction:column;align-items:center}
+.iv-page-home #twitch-live .head h2{font-size:clamp(30px,4vw,44px)}
+.iv-page-home .twitch-embed{grid-template-columns:minmax(0,1fr) minmax(250px,.34fr);gap:12px}
+.iv-page-home .twitch-player,.iv-page-home .twitch-chat{border:1px solid #46536a;border-radius:16px;background:#080b12}
+.iv-page-home .twitch-chat{min-height:400px}
+.iv-page-home #zapisy .twitch{border:1px solid #46536a;border-radius:18px;background:linear-gradient(110deg,#202d46,#1a2231);padding:25px}
+.panel,.round,.match,.result,.teamcard{background:#1b222e;border:1px solid #343f52;border-radius:16px;box-shadow:0 12px 28px #0002}
+.panel{padding:22px}
+.round{padding:17px}
+.round h3,.scorebig{color:#b9c9ff}
+.match,.result,.teamcard{background:#151b25;color:#eaf0f8}
+.teamline{color:#d5ddec}.teamline+.teamline{border-top:1px solid #343f52}
+.field input,.field textarea,input,select,textarea{background:#111722!important;color:#f1f3f8!important;border:1px solid #46536a!important;border-radius:10px!important}
+.field label,label{color:#bdc7d7}
+.notice{background:#202d46;border:1px solid #52678f;color:#dbe5ff;border-radius:12px}
+.tabs button{background:#202a3b;border:1px solid #46536a;color:#d5ddec;border-radius:10px}
+.tabs button.active{background:#7e9cff;color:#101522;border-color:#7e9cff}
+footer{background:transparent;border-top:1px solid #343c49;color:#8f9aab}
+@media(max-width:900px){#site-navbar nav.site-nav{width:calc(100% - 20px)}#site-navbar .site-nav .inner{flex-wrap:wrap}#site-navbar .navlinks{order:3;flex:0 0 100%;justify-content:center}#site-navbar .nav-actions{margin-left:auto}}
+@media(max-width:760px){body{padding-bottom:100px}.wrap{padding:0 16px}#site-navbar nav.site-nav{bottom:8px;border-radius:14px}#site-navbar .site-nav .inner{padding:8px}.iv-page-home .hero{padding-top:35px}.iv-page-home .hero-art{height:220px}.iv-page-home .stats{grid-template-columns:1fr;gap:8px}.iv-page-home .stat{padding:15px}.iv-page-home .twitch-embed{grid-template-columns:1fr}.iv-page-home .twitch-chat{height:400px}.rounds,.grid2,.results,.teamlist{grid-template-columns:1fr}.head{align-items:flex-start;flex-direction:column}}
