@@ -767,3 +767,9 @@ input,select,textarea,.field input,.field textarea{border-radius:12px!important}
     max-width:none!important;
   }
 }
+
+
+/* Mały odstęp pod przypiętym dockiem — treść strony nie zaczyna się tuż pod paskiem. */
+body{
+  padding-top:18px!important;
+}
