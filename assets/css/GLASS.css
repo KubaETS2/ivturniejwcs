@@ -194,31 +194,102 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--cyan)!important;out
 
 
 
-/* NAVBAR PATCH — desktop bez zawijania menu do drugiego wiersza */
-@media(min-width:901px){
+/* =========================================================
+   NAVBAR — JEDEN, RÓWNY UKŁAD NA WSZYSTKICH PODSTRONACH
+   Odstępy wzorowane na widoku Archiwum. Bez wyjątków dla
+   Drabinki, Drużyn, FACEIT ani stanu zalogowania.
+   ========================================================= */
+@media(min-width:1101px){
   .site-nav .inner{
+    display:flex!important;
     flex-wrap:nowrap!important;
-    gap:clamp(8px,1.25vw,18px)!important;
+    align-items:center!important;
+    gap:clamp(8px,1vw,14px)!important;
   }
-  .site-nav .brand,
-  .site-nav .navlinks,
-  .site-nav .nav-actions{
-    flex-wrap:nowrap!important;
-    min-width:0!important;
+  .site-nav .brand{
+    flex:0 0 auto!important;
+    min-width:max-content!important;
+    margin-right:clamp(2px,.35vw,7px)!important;
   }
-  .site-nav .brand{flex:0 0 auto!important}
   .site-nav .navlinks{
     display:flex!important;
     flex:1 1 auto!important;
-    white-space:nowrap!important;
+    min-width:0!important;
+    flex-wrap:nowrap!important;
+    align-items:center!important;
     justify-content:center!important;
-    gap:clamp(3px,.55vw,9px)!important;
+    gap:clamp(2px,.35vw,6px)!important;
+    white-space:nowrap!important;
   }
   .site-nav .navlinks a{
+    flex:0 1 auto!important;
+    min-width:0!important;
     white-space:nowrap!important;
-    padding-left:clamp(6px,.7vw,11px)!important;
-    padding-right:clamp(6px,.7vw,11px)!important;
-    font-size:clamp(10px,.82vw,13px)!important;
+    padding:11px clamp(6px,.55vw,9px)!important;
+    font-size:clamp(9px,.72vw,11px)!important;
   }
-  .site-nav .nav-actions{flex:0 0 auto!important;margin-left:auto!important}
+  .site-nav .nav-actions{
+    display:flex!important;
+    flex:0 0 auto!important;
+    align-items:center!important;
+    gap:8px!important;
+    margin-left:clamp(4px,.6vw,10px)!important;
+  }
+}
+
+/* =========================================================
+   ARCHIWUM: SZERSZA TABELA BEZ POZIOMEGO SCROLLA
+   Dotyczy wyłącznie podstrony archive.html.
+   ========================================================= */
+body.iv-page-archive main.wrap,
+body.iv-page-archive main.wrap > section,
+body.iv-page-archive #archiveContent,
+body.iv-page-archive #archiveContent > .panel{
+  width:100%!important;
+  max-width:none!important;
+  min-width:0!important;
+}
+body.iv-page-archive main.wrap{
+  width:min(96vw,1780px)!important;
+  max-width:1780px!important;
+  margin-left:auto!important;
+  margin-right:auto!important;
+}
+body.iv-page-archive .table-scroll{
+  width:100%!important;
+  max-width:100%!important;
+  min-width:0!important;
+  overflow-x:hidden!important;
+}
+body.iv-page-archive .tourney-content{
+  width:100%!important;
+  max-width:100%!important;
+  min-width:0!important;
+}
+body.iv-page-archive .tourney-content table{
+  width:100%!important;
+  max-width:100%!important;
+  min-width:0!important;
+  table-layout:fixed!important;
+}
+body.iv-page-archive .tourney-content th,
+body.iv-page-archive .tourney-content td{
+  min-width:0!important;
+  white-space:normal!important;
+  overflow-wrap:anywhere!important;
+  word-break:normal!important;
+}
+/* Tabela drużyn: więcej miejsca na rezerwowych i długie składy. */
+body.iv-page-archive .tourney-content th:nth-child(1),
+body.iv-page-archive .tourney-content td:nth-child(1){width:17%!important}
+body.iv-page-archive .tourney-content th:nth-child(2),
+body.iv-page-archive .tourney-content td:nth-child(2){width:12%!important}
+body.iv-page-archive .tourney-content th:nth-child(3),
+body.iv-page-archive .tourney-content td:nth-child(3){width:48%!important}
+body.iv-page-archive .tourney-content th:nth-child(4),
+body.iv-page-archive .tourney-content td:nth-child(4){width:23%!important}
+@media(max-width:760px){
+  body.iv-page-archive main.wrap{width:100%!important;max-width:100%!important}
+  body.iv-page-archive .tourney-content th,
+  body.iv-page-archive .tourney-content td{font-size:11px!important;padding:8px 6px!important}
 }
